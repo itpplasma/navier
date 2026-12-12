@@ -1,0 +1,6 @@
+plan = "PLAN.md"
+plan_max_lines = 150
+records = ["docs/proof-graph.yaml"]
+record_max_chars = 1000
+notes = ["docs", "notes"]
+forbid = ["PLAN.history-*.md", "PLAN.addendum-*.md", "**/*.history-through-*"]

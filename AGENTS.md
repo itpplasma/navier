@@ -94,3 +94,15 @@ There is **no generic executable game layer**. Do not recreate `research/game/`,
 Use existing project checker scripts directly. Add a checker/control only for a reusable exact obstruction, counterexample to an inference, evidence-class trap, or terminal-interface regression that future work is genuinely likely to violate.
 
 Formalization remains downstream of reviewed mathematics. `navier-formal` contains formal interfaces/coverage; formal kernel success does not by itself establish statement faithfulness. Preserve source provenance and licensing rules in the existing repository documentation.
+
+## Workflow, memory and repository split
+
+Workflow and roles follow the `math-frontier` skill: a whole-proof candidate
+in this research repository first, audited at the end, then Lean in the formal
+repository (published on Palomar when it passes), then the manuscript in the
+paper repository, then aligning paper and Lean. No Lean and no manuscript here.
+`PLAN.md` holds only the current state (at most 150 lines, checked by
+`frontier.py check`) and history stays in git, never in dated plan copies.
+Query records and notes with
+`~/code/prompts/skills/math-frontier/scripts/frontier.py ideas QUERY` or
+`dup FILE` instead of reading them whole.
